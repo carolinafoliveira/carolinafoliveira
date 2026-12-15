@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="860" alt="Carolina Oliveira · Desenvolvimento, dados e automação">
+  <img src="./banner-animado.gif" width="860" alt="Carolina Oliveira · Desenvolvimento, dados e automação">
 </p>
 
 ## O que eu construo
